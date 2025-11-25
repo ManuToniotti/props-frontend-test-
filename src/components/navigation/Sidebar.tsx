@@ -1,4 +1,4 @@
-import { Button, User } from '@heroui/react'
+import { Button } from '@heroui/react'
 import { Plus, Wallet, Share2, Settings, History } from 'lucide-react'
 
 type SidebarProps = {

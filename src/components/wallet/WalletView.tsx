@@ -1,5 +1,5 @@
-import { Button, Card, CardBody, Chip, Tab, Tabs } from '@heroui/react'
-import { ArrowRight, Globe2, Plus, Share2, Shield, Wallet } from 'lucide-react'
+import { Button, Tab, Tabs } from '@heroui/react'
+import { Plus, Share2, Shield, Wallet } from 'lucide-react'
 import { useState } from 'react'
 import type { PropFeedback, ValueTag } from '../../types'
 import { PropCard } from '../feed/PropCard'

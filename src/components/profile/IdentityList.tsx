@@ -1,4 +1,4 @@
-import { Badge, Card, CardBody, Chip } from '@heroui/react'
+import { Card, CardBody, Chip } from '@heroui/react'
 import { AtSign, Github, Mail, MessageCircle, Shield, Zap } from 'lucide-react'
 import type { ComponentType } from 'react'
 import type { Alias } from '../../types'

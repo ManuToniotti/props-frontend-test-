@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 
 export function SunDustOverlay() {
   // Randomize dust particle positions slightly on mount

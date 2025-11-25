@@ -8,7 +8,7 @@ import { feed, values } from './data/mockData'
 
 function App() {
   // For demo: toggle between landing and app with ?app query param
-  const [showApp, setShowApp] = useState(() => {
+  const [showApp] = useState(() => {
     return window.location.search.includes('app')
   })
   const [isGivePropsOpen, setIsGivePropsOpen] = useState(false)

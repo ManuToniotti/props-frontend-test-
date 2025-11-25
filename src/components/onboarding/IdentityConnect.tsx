@@ -1,5 +1,5 @@
 import { Button, Card, CardBody } from '@heroui/react'
-import { ArrowRight, Link, Mail, MessageCircle } from 'lucide-react'
+import { ArrowRight, Mail, MessageCircle } from 'lucide-react'
 
 export function IdentityConnect() {
   return (

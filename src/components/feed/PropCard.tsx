@@ -1,6 +1,5 @@
-import { Avatar, Card, CardBody, CardFooter, CardHeader, Chip } from '@heroui/react'
+import { Avatar, Card, Chip } from '@heroui/react'
 import { Quote } from 'lucide-react'
-import type { ComponentType } from 'react'
 import type { PropFeedback, ValueTag } from '../../types'
 
 type PropCardProps = {

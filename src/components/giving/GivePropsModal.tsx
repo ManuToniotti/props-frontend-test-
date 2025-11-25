@@ -9,12 +9,11 @@ import {
   ModalHeader,
   Select,
   SelectItem,
-  Slider,
   Switch,
   Textarea,
 } from '@heroui/react'
 import { useMemo, useState } from 'react'
-import { ChevronLeft, MessageSquarePlus, Send, Sparkles } from 'lucide-react'
+import { ChevronLeft, MessageSquarePlus, Send } from 'lucide-react'
 import type { ValueTag } from '../../types'
 
 type GivePropsModalProps = {
